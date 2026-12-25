@@ -1,0 +1,145 @@
+{
+  "United Kingdom": {
+    "selected": "Ridge",
+    "validation": {
+      "Prior 30 days": 27111.34606666667,
+      "Ridge": 19011.080860476646,
+      "Forest": 43616.70346376036
+    },
+    "test": {
+      "Prior 30 days": 20478.205433333333,
+      "Ridge": 45048.65974929844,
+      "Forest": 45816.00283634237
+    }
+  },
+  "EIRE": {
+    "selected": "Ridge",
+    "validation": {
+      "Prior 30 days": 1965.355,
+      "Ridge": 1251.293292835053,
+      "Forest": 1957.6335887025568
+    },
+    "test": {
+      "Prior 30 days": 7172.864999999999,
+      "Ridge": 4240.613432474079,
+      "Forest": 1910.7329405116727
+    }
+  },
+  "Germany": {
+    "selected": "Ridge",
+    "validation": {
+      "Prior 30 days": 573.3953333333334,
+      "Ridge": 475.31691347874545,
+      "Forest": 703.370987726251
+    },
+    "test": {
+      "Prior 30 days": 909.7769999999999,
+      "Ridge": 621.6564189215245,
+      "Forest": 994.3546547157098
+    }
+  },
+  "France": {
+    "selected": "Forest",
+    "validation": {
+      "Prior 30 days": 1712.7963333333332,
+      "Ridge": 1632.1801801079766,
+      "Forest": 656.9007343140933
+    },
+    "test": {
+      "Prior 30 days": 645.2766666666669,
+      "Ridge": 456.9460593642998,
+      "Forest": 886.8449059289981
+    }
+  },
+  "Norway": {
+    "selected": "Forest",
+    "validation": {
+      "Prior 30 days": 42.25333333333333,
+      "Ridge": 9601.381289520521,
+      "Forest": 1372.8864446464647
+    },
+    "test": {
+      "Prior 30 days": 1378.1496666666674,
+      "Ridge": 1175.693654671497,
+      "Forest": 832.4664334021164
+    }
+  },
+  "Spain": {
+    "selected": "Forest",
+    "validation": {
+      "Prior 30 days": 123.25499999999998,
+      "Ridge": 272.9014611313442,
+      "Forest": 104.73625449159174
+    },
+    "test": {
+      "Prior 30 days": 290.69199999999995,
+      "Ridge": 814.2212712773412,
+      "Forest": 555.953787325304
+    }
+  },
+  "Hong Kong": {
+    "selected": "Ridge",
+    "validation": {
+      "Prior 30 days": 1432.2886666666675,
+      "Ridge": 805.1443193512183,
+      "Forest": 2039.4316219047612
+    },
+    "test": {
+      "Prior 30 days": 82.55866666666667,
+      "Ridge": 3068.4121153040455,
+      "Forest": 2715.477723558442
+    }
+  },
+  "Portugal": {
+    "selected": "Ridge",
+    "validation": {
+      "Prior 30 days": 3418.0213333333345,
+      "Ridge": 3591.494225090538,
+      "Forest": 3638.6049847159697
+    },
+    "test": {
+      "Prior 30 days": 3684.7073333333324,
+      "Ridge": 2245.5622055997824,
+      "Forest": 64.59874588504671
+    }
+  },
+  "Singapore": {
+    "selected": "Forest",
+    "validation": {
+      "Prior 30 days": 11493.233666666665,
+      "Ridge": 5145.195054001635,
+      "Forest": 302.12472410419207
+    },
+    "test": {
+      "Prior 30 days": 130.594,
+      "Ridge": 93140.5003724699,
+      "Forest": 129.565872
+    }
+  },
+  "Netherlands": {
+    "selected": "Ridge",
+    "validation": {
+      "Prior 30 days": 321.5453333333333,
+      "Ridge": 270.5767061229613,
+      "Forest": 283.1304793442668
+    },
+    "test": {
+      "Prior 30 days": 358.0606666666666,
+      "Ridge": 310.21597729941374,
+      "Forest": 255.39738195209253
+    }
+  },
+  "all": {
+    "selected": "Ridge",
+    "validation": {
+      "Prior 30 days": 28646.97473333334,
+      "Ridge": 21613.967609865496,
+      "Forest": 56932.14861758089
+    },
+    "test": {
+      "Prior 30 days": 23152.694366666667,
+      "Ridge": 45226.71172892887,
+      "Forest": 46689.52948589766
+    }
+  }
+}

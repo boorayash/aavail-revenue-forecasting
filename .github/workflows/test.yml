@@ -1,0 +1,11 @@
+name: Container verification
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t forecast .
+      - run: |
+          docker run -d -p 8080:8080 forecast
+          curl --retry 10 --retry-connrefused -fsS http://localhost:8080/health
